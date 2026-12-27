@@ -1,5 +1,5 @@
 # SQL-PROJECT
-# Sales and Warranty Analysis (MySQL)
+# APPLE SALES AND WARANTY ANALYSIS (MySQL)
 
 A MySQL project that loads retail sales, store, product, category and warranty data from CSV files, links the tables, checks data quality and answers business questions about sales, revenue and warranty claims.
 
